@@ -14,6 +14,7 @@ import { useIntl } from 'react-intl';
 import { useMediaQuery } from 'usehooks-ts';
 import {
   // AddIcon,
+  Breadcrumb,
   Breadcrumbs,
   Container,
   QuantaTextField,
@@ -279,11 +280,13 @@ export function Contents({
       <article id="content">
         <section className="topbar">
           <div className="title-block">
-            <Breadcrumbs
-              includeRoot={true}
-              root="/contents"
-              items={breadcrumbs}
-            />
+            <Breadcrumbs root={{ '@id': '/contents' }} items={breadcrumbs}>
+              {(item) => (
+                <Breadcrumb id={item['@id']} href={item['@id']}>
+                  {item.title}
+                </Breadcrumb>
+              )}
+            </Breadcrumbs>
             <h1>{title}</h1>
           </div>
           {!isMobileScreenSize && (
