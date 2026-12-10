@@ -1,5 +1,20 @@
 
 
+## [0.5.6](https://github.com/collective/volto-contents-next/compare/v0.5.4...v0.5.6) (2026-12-10)
+
+
+### Bug Fixes
+
+* close popover on click outside ([f75ecda](https://github.com/collective/volto-contents-next/commit/f75ecda33f22e4484df9ab7b1c3d7be2c15926a6))
+* import icons from `@plone/components/Icons` ([#2](https://github.com/collective/volto-contents-next/issues/2)) ([fa467cd](https://github.com/collective/volto-contents-next/commit/fa467cd1663cebeced49f4df505dadeeee777f43))
+* pass the missing children render prop to Breadcrumbs in Contents ([#4](https://github.com/collective/volto-contents-next/issues/4)) ([3b34fba](https://github.com/collective/volto-contents-next/commit/3b34fba4567dbf6a908a40ba69889211ca7cb4c9))
+
+
+### Maintenance
+
+* release v0.5.5 ([cd822bb](https://github.com/collective/volto-contents-next/commit/cd822bb582f0ad71028fc773aa07cdde46d7c5f9))
+* yarn lock ([e35ef8a](https://github.com/collective/volto-contents-next/commit/e35ef8a070fa46cb9bae3a2cceddcca5bcd09976))
+
 ## [0.5.5](https://github.com/collective/volto-contents-next/compare/v0.5.4...v0.5.5) (2026-05-06)
 
 
